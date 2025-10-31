@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Knife Bank</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>Knife Bank</h1>
+      <div class="controls">
+        <button id="btn-new" class="btn btn-new">NEW</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <aside class="sidebar" id="sidebar">
+        <h3>Fenêtres</h3>
+        <div id="banks-list" class="banks-list"></div>
+      </aside>
+
+      <section class="canvas" id="canvas">
+        <div class="empty-hint">Clique sur NEW pour créer une fenêtre avec 5 emplacements.</div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
